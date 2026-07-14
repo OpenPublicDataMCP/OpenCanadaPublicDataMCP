@@ -1,0 +1,13 @@
+# bra-opendata
+
+MCP server for [City of Brampton open data](https://geohub.brampton.ca). ~528 datasets. ArcGIS Hub DCAT feed. No API key.
+
+## Tools
+
+- `search_bra_datasets(query, limit)` — title/keyword/description substring
+- `get_bra_dataset(id)` — full DCAT metadata + distributions
+- `list_recent_bra_datasets(limit)`
+- `list_bra_themes()` — themes with counts
+- `get_bra_stats()`
+
+Catalog is cached for 1 hour to avoid re-downloading the 5MB DCAT feed on every call.
